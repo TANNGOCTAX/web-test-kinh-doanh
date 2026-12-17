@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: web-test-kinh-doanh
+    runtime: docker
+    plan: free
+    healthCheckPath: /login
+    envVars:
+      - key: THU_BI_MAT
+        generateValue: true
