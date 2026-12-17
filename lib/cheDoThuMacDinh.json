@@ -1,0 +1,232 @@
+{
+"rooms": {
+"id": "gen_random_uuid()",
+"type": "'main'"
+},
+"roles": {
+"is_system": "false",
+"created_at": "now()"
+},
+"staff": {
+"role": "'staff'",
+"created_at": "now()",
+"is_active": "true"
+},
+"clients": {
+"id": "gen_random_uuid()",
+"debt_cycle": "'monthly'",
+"is_active": "true",
+"created_at": "now()",
+"status": "'active'",
+"monthly_fee": "0",
+"fee_period": "'monthly'",
+"report_type": "'monthly'",
+"other_debt": "0",
+"is_hkd": "false",
+"dvk_only": "false",
+"khong_vat": "false",
+"gia_han_thu_thang": "0",
+"uses_hcns": "false"
+},
+"client_secondary_staff": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"client_credentials": {
+"id": "gen_random_uuid()",
+"sort_order": "0",
+"updated_at": "now()"
+},
+"client_change_log": {
+"id": "gen_random_uuid()",
+"action": "'update'",
+"changed_at": "now()"
+},
+"task_definitions": {
+"id": "gen_random_uuid()",
+"sort_order": "0",
+"applies_to": "'monthly'",
+"report_type": "'monthly'",
+"is_active": "true"
+},
+"task_records": {
+"id": "gen_random_uuid()",
+"is_done": "false"
+},
+"service_fees": {
+"id": "gen_random_uuid()",
+"amount": "0",
+"created_at": "now()",
+"type": "'ketoan'"
+},
+"debt_records": {
+"id": "gen_random_uuid()",
+"amount_due": "0",
+"amount_collected": "0",
+"is_quarterly_auto": "false",
+"updated_at": "now()"
+},
+"debt_rollovers": {
+"id": "gen_random_uuid()",
+"rolled_amount": "0",
+"remaining_amount": "0",
+"source": "'ketoan'",
+"created_at": "now()"
+},
+"staff_extra_roles": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"sales_channels": {
+"id": "gen_random_uuid()",
+"sort_order": "0",
+"is_active": "true",
+"created_at": "now()"
+},
+"sales_leads": {
+"id": "gen_random_uuid()",
+"stage": "'moi'",
+"created_at": "now()",
+"updated_at": "now()",
+"stage_changed_at": "now()",
+"is_deleted": "false"
+},
+"sales_lead_activities": {
+"id": "gen_random_uuid()",
+"kind": "'goi'",
+"created_at": "now()"
+},
+"sales_quotes": {
+"id": "gen_random_uuid()",
+"survey": "'{}'",
+"fees": "'{}'",
+"standard_monthly": "0",
+"monthly_final": "0",
+"override_on": "false",
+"price_status": "'ok'",
+"contract_status": "'draft'",
+"is_deleted": "false",
+"created_at": "now()",
+"updated_at": "now()"
+},
+"tax_accounts": {
+"id": "gen_random_uuid()",
+"status": "'not_connected'",
+"created_at": "now()",
+"updated_at": "now()"
+},
+"tax_filing_types": {
+"id": "gen_random_uuid()",
+"sort_order": "0",
+"is_active": "true"
+},
+"tax_client_filings": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"tax_obligations": {
+"id": "gen_random_uuid()",
+"state": "'not_filed'",
+"created_at": "now()"
+},
+"tax_filings": {
+"id": "gen_random_uuid()",
+"form_kind": "'Chính thức'",
+"submit_no": "1",
+"amend_no": "0",
+"state": "'received'",
+"synced_at": "now()"
+},
+"tax_notices": {
+"id": "gen_random_uuid()",
+"notice_kind": "'khac'",
+"priority": "'info'",
+"created_at": "now()"
+},
+"tax_sync_jobs": {
+"id": "gen_random_uuid()",
+"portal": "'dvc'",
+"trigger_kind": "'manual'",
+"captcha_count": "0",
+"started_at": "now()",
+"new_filings": "0",
+"changed_filings": "0"
+},
+"tax_holidays": {
+"id": "gen_random_uuid()"
+},
+"tax_access_logs": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"other_services": {
+"id": "gen_random_uuid()",
+"amount": "0",
+"status": "'open'",
+"created_at": "now()"
+},
+"other_service_payments": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"debt_writeoffs": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"kpi_violations": {
+"id": "gen_random_uuid()",
+"created_at": "now()"
+},
+"checklist_reviews": {
+"id": "gen_random_uuid()",
+"reviewed_at": "now()",
+"done_count": "0"
+},
+"sales_quote_items": {
+"id": "gen_random_uuid()",
+"sort_order": "0",
+"billing": "'monthly'",
+"amount": "0",
+"to_savitax": "true",
+"created_at": "now()",
+"tinh_hoa_hong": "true"
+},
+"sales_contract_payments": {
+"id": "gen_random_uuid()",
+"gross": "0",
+"vat_rate": "8",
+"net": "0",
+"created_at": "now()",
+"updated_at": "now()"
+},
+"sales_bonus_settings": {
+"id": "1",
+"nguong_thu_viec": "30000000",
+"nguong_chinh_thuc": "35000000",
+"ty_le": "10",
+"vat_rate": "8",
+"updated_at": "now()"
+},
+"sales_staff_bonus": {
+"level": "'chinh_thuc'",
+"updated_at": "now()"
+},
+"sales_bonus_reports": {
+"id": "gen_random_uuid()",
+"doanh_so": "0",
+"nguong": "0",
+"ty_le": "10",
+"vuot": "0",
+"thuong": "0",
+"trang_thai": "'cho_duyet'",
+"created_at": "now()",
+"updated_at": "now()"
+},
+"bao_cao_khach": {
+"id": "gen_random_uuid()",
+"so_lieu": "'{}'",
+"ghi_chu": "'{}'",
+"created_at": "now()",
+"updated_at": "now()"
+}
+}

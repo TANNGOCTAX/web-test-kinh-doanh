@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root { color-scheme: only light; --background: #FFFDF5; --foreground: #2B2118; }
+
+/* Màu chủ đạo: VÀNG = bảng màu của web báo giá công ty (vàng logo, cam/đỏ nhấn, nâu đậm). Đổi bảng xanh mặc định của Tailwind: mọi class blue-* ra màu này. */
+@theme {
+  --color-blue-50:  #FFFBEA;
+  --color-blue-100: #FBF0C4;
+  --color-blue-200: #F7E9B0;
+  --color-blue-300: #F7E36B;
+  --color-blue-400: #E3BE4D;
+  --color-blue-500: #D0A63A;
+  --color-blue-600: #B3261E;
+  --color-blue-700: #8E1D17;
+  --color-blue-800: #6E1510;
+  --color-blue-900: #9E1F18;
+}
+
+body { background: var(--background); color: var(--foreground); font-family: "Be Vietnam Pro", "Segoe UI", Arial, Helvetica, sans-serif; }

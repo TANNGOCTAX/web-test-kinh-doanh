@@ -1,0 +1,194 @@
+{
+ "TNG1": {
+  "status": "sourced",
+  "source": "TEMPLETE BÁO GIÁ — khuôn Tạm ngưng",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu tạm ngừng hoạt động của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thông báo tạm ngừng hoạt động.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TNG2": {
+  "status": "sourced",
+  "source": "TEMPLETE BÁO GIÁ — khuôn Tạm ngưng",
+  "items": [
+   "Theo dõi, nhắc lịch thời hạn tạm ngừng hoạt động của doanh nghiệp.",
+   "Kê khai các tờ khai, báo cáo thuế có phát sinh.",
+   "Thông báo các nghĩa vụ pháp lý, thuế phát sinh mà Tấn Ngọc nhận được thông tin.",
+   "Hỗ trợ tư vấn các thủ tục liên quan trong thời gian tạm ngừng hoạt động."
+  ]
+ },
+ "GTH1": {
+  "status": "sourced",
+  "source": "TEMPLETE BÁO GIÁ — Khuôn 2-LK, tầng 1 mục 1.1",
+  "items": [
+   "Soạn và nộp hồ sơ chấm dứt hiệu lực mã số thuế tại cơ quan thuế quản lý.",
+   "Soạn và nộp hồ sơ giải thể doanh nghiệp tại Sở Tài chính/Cơ quan đăng ký kinh doanh theo quy định hiện hành.",
+   "Soạn và nộp hồ sơ đề nghị xác nhận hoàn thành nghĩa vụ thuế xuất nhập khẩu tại cơ quan Hải quan.",
+   "Đại diện doanh nghiệp làm việc với cơ quan thuế trong phạm vi hồ sơ giải thể trên cơ sở số liệu, hồ sơ và chứng từ do khách hàng cung cấp.",
+   "Theo dõi tình trạng xử lý hồ sơ và thông báo cho khách hàng các vấn đề phát sinh trong quá trình giải thể.",
+   "Nhận kết quả hoàn tất thủ tục giải thể và bàn giao hồ sơ cho khách hàng."
+  ]
+ },
+ "TD09": {
+  "status": "sourced",
+  "source": "TEMPLETE BÁO GIÁ — Khuôn 2-LK, tầng 1 mục 1.2; TL.PT.01 mục C1",
+  "items": [
+   "Hồ sơ thay đổi đăng ký doanh nghiệp.",
+   "Chốt nghĩa vụ thuế tại cơ quan thuế nơi đi.",
+   "Chuyển cơ quan thuế quản lý.",
+   "Khắc dấu (nếu cần)."
+  ]
+ },
+ "QT-LK": {
+  "status": "sourced",
+  "source": "TEMPLETE BÁO GIÁ — Khuôn 2-LK, tầng 2 mục 2.1",
+  "items": [
+   "Thay mặt doanh nghiệp làm việc với cơ quan thuế trong quá trình thanh tra, kiểm tra thuế.",
+   "Giải trình các nội dung liên quan đến hoạt động sản xuất kinh doanh và nghĩa vụ thuế của doanh nghiệp.",
+   "Tham gia các buổi làm việc với đoàn thanh tra, kiểm tra và hỗ trợ phản hồi các yêu cầu phát sinh.",
+   "Hỗ trợ doanh nghiệp đến khi hoàn tất quá trình thanh tra, kiểm tra theo phạm vi công việc được thống nhất."
+  ]
+ },
+ "TD01": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thay đổi tên công ty.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD02": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ chuyển đổi loại hình doanh nghiệp.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD03": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ chuyển đổi sang công ty cổ phần.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD04": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thay đổi thành viên góp vốn, cổ đông.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD05": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thay đổi vốn điều lệ.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD06": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thay đổi người đại diện theo pháp luật.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD07": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thay đổi, bổ sung ngành nghề kinh doanh.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD08": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thay đổi địa chỉ trụ sở.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TD-CN": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ cập nhật thông tin doanh nghiệp.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "DP01": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thành lập chi nhánh.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "DP02": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thành lập văn phòng đại diện.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "DP03": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thành lập kho hàng, cửa hàng.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "DP04": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thành lập địa điểm kinh doanh.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ },
+ "TNG-TT": {
+  "status": "draft",
+  "source": "Mẫu theo khuôn Tạm ngưng trong TEMPLETE, chưa được Trưởng phòng duyệt cho dịch vụ này",
+  "items": [
+   "Tiếp nhận thông tin và nhu cầu của doanh nghiệp.",
+   "Soạn toàn bộ hồ sơ thông báo tiếp tục kinh doanh trước thời hạn.",
+   "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh.",
+   "Nhận và bàn giao kết quả cho khách hàng."
+  ]
+ }
+}

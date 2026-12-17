@@ -1,0 +1,8 @@
+node_modules
+.next
+.thu-db.json
+.env.local
+
+TAI-KHOAN-THU.txt
+.thu-db.json
+bao-phi-xuat/

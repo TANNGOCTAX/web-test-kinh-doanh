@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "source": "TNT.TL.PT.01 Bảng giá dịch vụ doanh nghiệp (áp dụng đến 31/12/2027, trạng thái: dự thảo đã duyệt — chờ ký) + TNT.TL.PT.03 Danh mục mã dịch vụ + TEMPLETE BÁO GIÁ (nội dung đầu việc) + quyết định của người dùng ngày 11/11/2026",
+    "currency": "VND",
+    "vat_rate": 0.08,
+    "vat_note": "Người dùng chốt GTGT dịch vụ 8% (11/11/2026). Chỉ áp cho phí dịch vụ của Tấn Ngọc, không áp cho phí bên thứ ba. Đổi thuế suất tại đây khi văn bản thay đổi.",
+    "quote_validity_days": 20,
+    "handover_days_after_payment": 10
+  },
+  "company": {
+    "name": "CÔNG TY TNHH ĐẠI LÝ THUẾ TẤN NGỌC",
+    "address": "179 Nguyễn Cư Trinh, Phường Cầu Ông Lãnh, TP.HCM",
+    "mst": "0313820258",
+    "email": "info@tanngoctax.com",
+    "hotline": "0798 786 786",
+    "khuon_ref": "TNT.TL.PT.04"
+  },
+  "accounts": {
+    "techcombank": {"holder": "CÔNG TY TNHH ĐẠI LÝ THUẾ TẤN NGỌC", "number": "63379", "bank": "TMCP Kỹ Thương Việt Nam — Techcombank", "use": "Dịch vụ vụ việc (VV) và thành lập"},
+    "acb": {"holder": "CÔNG TY TNHH ĐẠI LÝ THUẾ TẤN NGỌC", "number": "1990008888", "bank": "TMCP Á Châu — ACB", "use": "Dịch vụ thường xuyên (TX): kế toán – thuế, BHXH định kỳ, KS, CV"}
+  },
+  "accounting": {
+    "invoice_bands": [[1, 0, 20], [2, 20, 50], [3, 50, 150], [4, 150, 300], [5, 300, 500], [6, 500, 1000], [7, 1000, 2000], [8, 2000, null]],
+    "revenue_bands_ty": [[1, 0, 2], [2, 2, 4], [3, 4, 6], [4, 6, 10], [5, 10, 30], [6, 30, 80], [7, 80, 150], [8, 150, null]],
+    "boundary_note": "Bảng giá ghi các dải chạm nhau (vd 20–50 và 50–150). Giá trị trùng mốc 50/150/300/500/1000 (hóa đơn) hoặc 4/6/10/30/80 (tỷ) là mơ hồ — KHÔNG tự chọn, hỏi chuyên viên/TP PT hoặc truyền --inv-bac/--rev-bac.",
+    "ambiguous_invoice_values": [50, 150, 300, 500, 1000],
+    "ambiguous_revenue_values_ty": [4, 6, 10, 30, 80],
+    "g1": {"1": 1000000, "2": 1500000, "3": 2000000, "4": 2500000, "5": 3000000, "6": 3500000, "7": 4000000, "8": 4500000},
+    "g2": {
+      "DV": {"1": 2500000, "2": 3000000, "3": 3500000, "4": 4000000, "5": 5000000, "6": 6500000, "7": 9000000},
+      "TM": {"1": 3000000, "2": 3500000, "3": 4000000, "4": 5000000, "5": 5500000, "6": 7000000, "7": 10000000},
+      "SX": {"1": 3500000, "2": 4200000, "3": 4800000, "4": 5800000, "5": 6200000, "6": 8000000, "7": 11500000}
+    },
+    "bac8_per_invoice_over_2000": {"g1": 3000, "DV": 4000, "TM": 5000, "SX": 6000},
+    "bac8_note": "Gói 1 bậc 8 = 4.500.000 + 3.000đ/tờ vượt 2.000. Gói 2 = phí bậc 7 theo ngành + 4.000 (DV) / 5.000 (TM) / 6.000 (SX) đ/tờ vượt. Doanh thu > 150 tỷ nhưng ≤ 2.000 hóa đơn: không có tờ vượt nên phí = phí bậc 7 (Gói 2) hoặc 4.500.000 (Gói 1). Nên báo TP PT xác nhận.",
+    "labor_surcharge": [[0, 10, 0], [11, 20, 500000], [21, 50, 1200000], [51, 100, 2500000]],
+    "labor_over_100": "Báo giá riêng",
+    "fdi_pct_of_base": 0.30,
+    "xnk": 1000000,
+    "fx": 500000,
+    "related_party": 2000000,
+    "tax_incentive": 500000,
+    "bank_account_from_4th_each": 200000,
+    "warehouse_from_2nd_each": 500000,
+    "annual_fee_months": 1,
+    "adjustment_declaration_pct": 0.20,
+    "extra_voucher_fee_each": 100000,
+    "extra_voucher_note": "Từ lần thứ 2 trong kỳ (bản 21_TNT.TL.PT.04; người dùng xác nhận áp dụng)",
+    "settlement_prep_min_per_year": 2000000
+  },
+  "thanhtra": {
+    "note": "Đồng hành thanh tra, kiểm tra thuế (D3). Cột 'có hợp đồng' = mức dành cho khách có hợp đồng thường xuyên.",
+    "years": {"1": {"contract": 10000000, "walkin": 15000000}, "2": {"contract": 15000000, "walkin": 22500000}, "3+": {"contract": 20000000, "walkin": 30000000}},
+    "codes": {"contract": {"1": "DH02", "2": "DH03", "3+": "DH04"}, "walkin": {"1": "DH12", "2": "DH13", "3+": "DH14"}},
+    "bump_rule": "Nâng một bậc khi có 1 trong 3 yếu tố: (a) FDI/liên kết/XNK/ưu đãi thuế; (b) kỳ bị kiểm tra do đơn vị khác thực hiện; (c) từ hai sắc thuế trở lên. Nâng một bậc = chuyển sang dòng kế tiếp; đã ở dòng cuối thì báo TP PT."
+  },
+  "giaitrinh": {
+    "note": "Giải trình theo vụ việc (D3), theo số nội dung giải trình.",
+    "rows": [
+      {"min": 1, "max": 1, "label": "1 nội dung", "contract": 3000000, "walkin": 5000000},
+      {"min": 2, "max": 3, "label": "2–3 nội dung", "contract": 5000000, "walkin": 6500000},
+      {"min": 4, "max": 6, "label": "4–6 nội dung", "contract": 7500000, "walkin": 8500000},
+      {"min": 7, "max": null, "label": "Trên 6 nội dung hoặc phải rà lại sổ sách", "contract": 10000000, "walkin": 10000000}
+    ],
+    "einvoice_registration_explanation": 3000000
+  },
+  "sosach": {
+    "note": "D2 — chuẩn bị hồ sơ quyết toán, 3 cấp độ (+1.1 rà soát BCTC các năm).",
+    "level1_contract": {"months": 1, "min": 2000000, "free_if_no_revenue": true, "desc": "Khoản 'chuẩn bị và giải trình quyết toán năm' = 1 tháng phí dịch vụ, tối thiểu 2.000.000/năm, miễn phí năm không phát sinh doanh thu (không thu hai lần)"},
+    "level1_walkin_range": [5000000, 10000000],
+    "level1_1_contract_per_year": 2000000,
+    "level1_1_walkin_range": [3000000, 5000000],
+    "level2_pct": 0.60,
+    "level2_walkin_min_per_year": 15000000,
+    "level3_pct_range": [0.70, 1.00],
+    "level3_walkin_min_per_year": 20000000,
+    "monthly_fee_note": "Phí tháng: khách có hợp đồng = phí dịch vụ đang trả; khách vãng lai = phí Gói 2 theo bậc và ngành (phí gốc theo bậc, chưa cộng phụ phí — cần xác nhận nếu khách có phụ phí)."
+  },
+  "bhxh_monthly": {"note": "Theo dõi BHXH định kỳ (TX — ACB), phí/tháng theo số lao động", "rows": [[0, 10, 1000000], [11, 20, 1500000], [21, 50, 2200000], [51, 100, 3500000]], "over_100": "Báo giá riêng"},
+  "third_party": {
+    "note": "Phí bên thứ ba: khách thanh toán trực tiếp cho nhà cung cấp; không phải doanh thu Tấn Ngọc, không chịu GTGT. Kiểm tra lại bảng giá nhà cung cấp trước khi báo.",
+    "hdt": {
+      "300": {"Minvoice": 900000, "MISA": 1450000},
+      "500": {"Minvoice": 1020000, "MISA": 1650000},
+      "1000": {"Minvoice": 1270000, "MISA": 2050000},
+      "3000": {"Minvoice": 2460000, "MISA": null},
+      "10000": {"Minvoice": 4300000, "MISA": 6250000}
+    },
+    "hdt_note": "Giá = phí dịch vụ + phí khởi tạo lần đầu (Minvoice khởi tạo 600.000; MISA 1.000.000). MISA 3.000 số: hỏi lại nhà cung cấp trước khi báo.",
+    "may_tinh_tien": {
+      "300": {"Minvoice": 750000, "MISA": 750000},
+      "500": {"Minvoice": 810000, "MISA": 850000},
+      "1000": {"Minvoice": 935000, "MISA": 1050000},
+      "3000": {"Minvoice": 1530000, "MISA": null},
+      "5000": {"Minvoice": null, "MISA": 2450000},
+      "10000": {"Minvoice": 2450000, "MISA": 3550000}
+    },
+    "cks": {
+      "ICA-Minvoice 1 năm": {"price": 1200000, "renew": 800000},
+      "ICA-Minvoice 3 năm": {"price": 1590000, "renew": 1210000},
+      "MISA eSign 1 năm": {"price": 1850000, "renew": null},
+      "MISA eSign 3 năm": {"price": 3550000, "renew": null},
+      "ICA 6 tháng": {"price": 750000, "renew": null},
+      "Thay đổi thông tin chứng thư số": {"price": 108000, "renew": null}
+    },
+    "no_price": "MISA eShop, CukCuk, MeInvoice (bán hàng, nhà hàng): chưa có giá — hỏi TP PT"
+  },
+  "thanh_lap_packages": {
+    "CO_BAN": {"code": "TL01", "name": "GÓI CƠ BẢN", "price": 1950000, "audience": "Chỉ cần giấy phép", "tax_filing": "Không", "misa": "Không", "cks": "Không", "hdt": "Không"},
+    "KHOI_NGHIEP": {"code": "TL02", "name": "GÓI KHỞI NGHIỆP (Khuyên dùng)", "price": 5250000, "audience": "Doanh nghiệp mới thành lập, cần hỗ trợ tư vấn kế toán", "tax_filing": "Có", "misa": "Có", "cks": "1 năm", "hdt": "300 số"},
+    "DOC_LAP": {"code": "TL03", "name": "GÓI ĐỘC LẬP", "price": 5500000, "audience": "Doanh nghiệp đã có bộ phận kế toán", "tax_filing": "Có", "misa": "Không", "cks": "3 năm", "hdt": "1.000 số"},
+    "rush_fee": 2000000,
+    "rush_note": "Dịch vụ nhanh: hoàn thành trong 05–07 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ, +2.000.000 (chưa gồm GTGT). Áp dụng: thành lập DN, đơn vị phụ thuộc, thay đổi ĐKKD, thay đổi địa chỉ trụ sở.",
+    "post_incentive": "Sau thành lập: khách CÓ cam kết ký 12 tháng (ghi thành điều khoản hợp đồng) được miễn phí 2 tháng Gói 2 (= 2 × phí Gói 2 theo bậc và ngành); khách KHÔNG cam kết được miễn phí 2 tháng Gói 1 (= 2 × phí Gói 1 theo bậc). DN chưa có doanh thu: bậc theo doanh thu dự kiến, tối thiểu bậc 1. Phải ghi giá trị ưu đãi bằng số tiền."
+  },
+  "services": {
+    "TV01": {"name": "Tư vấn cơ bản trước thành lập", "unit": "lần", "kind": "VV", "price": 1000000, "khuon": "1", "note": "Hoàn 100% khi khách thành lập tại Tấn Ngọc"},
+    "TV02": {"name": "Tư vấn chuyên sâu trước thành lập", "unit": "gói", "kind": "VV", "price": 3000000, "khuon": "1", "note": "1 doanh nghiệp, 1 loại hình; không hoàn phí"},
+    "DP01": {"name": "Thành lập Chi nhánh công ty", "unit": "lần", "kind": "VV", "price": 1500000, "khuon": "1", "rush": true},
+    "DP02": {"name": "Thành lập Văn phòng đại diện", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true},
+    "DP03": {"name": "Thành lập Kho hàng · Cửa hàng", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true},
+    "DP04": {"name": "Thành lập Địa điểm kinh doanh", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true},
+    "TD01": {"name": "Thay đổi tên công ty (kèm khắc dấu mới)", "unit": "lần", "kind": "VV", "price": 1700000, "khuon": "1", "rush": true},
+    "TD02": {"name": "Chuyển đổi loại hình doanh nghiệp", "unit": "lần", "kind": "VV", "price": 1700000, "khuon": "1", "rush": true},
+    "TD03": {"name": "Chuyển đổi sang công ty cổ phần", "unit": "lần", "kind": "VV", "price": 2000000, "khuon": "1", "rush": true},
+    "TD04": {"name": "Thay đổi thành viên góp vốn, cổ đông", "unit": "lần", "kind": "VV", "price": 1500000, "khuon": "1", "rush": true},
+    "TD05": {"name": "Thay đổi vốn điều lệ", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true},
+    "TD06": {"name": "Thay đổi người đại diện theo pháp luật", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true, "note": "Bảng giá cũng áp mức này cho giám đốc, người đứng đầu đơn vị phụ thuộc"},
+    "TD07": {"name": "Thay đổi, bổ sung ngành nghề kinh doanh", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true, "extra": {"param": "codes", "free": 10, "each": 100000, "label": "mã ngành vượt 10 mã"}, "note": "Dưới 10 mã: 1.200.000; vượt 10 mã +100.000/mã. Đúng 10 mã: bảng giá không nói rõ — tính chưa vượt, xác nhận với TP PT"},
+    "TD08": {"name": "Thay đổi địa chỉ trụ sở — cùng cơ quan thuế", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "rush": true},
+    "TD09": {"name": "Thay đổi địa chỉ trụ sở — khác cơ quan thuế (chuyển địa bàn)", "unit": "lần", "kind": "VV", "price": 5000000, "khuon": "2LK", "rush": true,
+      "scope": ["Hồ sơ thay đổi đăng ký doanh nghiệp", "Chốt nghĩa vụ thuế tại cơ quan thuế nơi đi", "Chuyển cơ quan thuế quản lý", "Khắc dấu (nếu cần)"],
+      "note": "Không gồm: rà soát hồ sơ thuế, kiểm tra kê khai các năm trước, lập bổ sung sổ sách/BCTC/tờ khai, quyết toán, xử lý nợ thuế, giải trình. Báo phí liên kết 3 tầng, Cấp 3"},
+    "TD-CN": {"name": "Cập nhật thông tin doanh nghiệp", "unit": "lần", "kind": "VV", "price": 1200000, "khuon": "1", "uncoded": true, "note": "Có giá trong TL.PT.01 mục C1 nhưng chưa có mã trong TL.PT.03"},
+    "TB01": {"name": "Hoàn thiện thuế ban đầu", "unit": "lần", "kind": "VV", "price": 1500000, "khuon": "1"},
+    "TNG1": {"name": "Tạm ngừng hoạt động doanh nghiệp", "unit": "hồ sơ", "kind": "VV", "price": 1200000, "khuon": "2",
+      "scope": ["Tiếp nhận thông tin và nhu cầu tạm ngừng hoạt động của doanh nghiệp", "Soạn toàn bộ hồ sơ thông báo tạm ngừng hoạt động", "Đại diện nộp hồ sơ tại cơ quan đăng ký kinh doanh", "Nhận và bàn giao kết quả cho khách hàng"]},
+    "TNG-TT": {"name": "Tiếp tục kinh doanh trước thời hạn", "unit": "hồ sơ", "kind": "VV", "price": 1200000, "khuon": "2", "uncoded": true, "note": "Có giá trong TL.PT.01 mục C2, chưa có mã trong TL.PT.03"},
+    "TNG2": {"name": "Theo dõi hồ sơ tạm ngưng doanh nghiệp", "unit": "năm", "kind": "VV", "price": 2000000, "khuon": "2",
+      "scope": ["Theo dõi, nhắc lịch thời hạn tạm ngừng hoạt động của doanh nghiệp", "Kê khai các tờ khai, báo cáo thuế có phát sinh", "Thông báo các nghĩa vụ pháp lý, thuế phát sinh mà Tấn Ngọc nhận được thông tin", "Hỗ trợ tư vấn các thủ tục liên quan trong thời gian tạm ngừng hoạt động"],
+      "note": "Người dùng xác nhận áp dụng cho mọi khách (không giới hạn khách có hợp đồng)"},
+    "BH01": {"name": "Gói tư vấn + đăng ký BHXH lần đầu", "unit": "lần", "kind": "VV", "price": 3000000, "khuon": "1", "extra": {"param": "people", "free": 10, "each": 100000, "label": "lao động vượt 10 người"}},
+    "BH02": {"name": "Theo dõi BHXH định kỳ", "unit": "tháng", "kind": "TX", "table": "bhxh_monthly", "khuon": "2"},
+    "BH03": {"name": "Xử lý sự vụ BHXH", "unit": "sự vụ", "kind": "VV", "price": 1000000, "khuon": "1", "extra": {"param": "people", "free": 5, "each": 100000, "label": "người từ thứ 6"}},
+    "BH04": {"name": "Sự vụ BHXH phức tạp (gộp sổ, tử tuất, TNLĐ-BNN, truy đóng)", "unit": "sự vụ", "kind": "VV", "price": 3000000, "khuon": "1", "manual_extra": [500000, 1000000], "note": "Phát sinh thêm hồ sơ: +500.000–1.000.000 (chuyên viên nhập). Cấp 3"},
+    "LD01": {"name": "Soạn hợp đồng lao động — trọn gói 10 hợp đồng đầu", "unit": "lần", "kind": "VV", "price": 3000000, "khuon": "2", "extra": {"param": "contracts", "free": 10, "each": 100000, "label": "hợp đồng từ thứ 11"}},
+    "LD02": {"name": "Thang bảng lương", "unit": "lần", "kind": "VV", "price": 3000000, "khuon": "2", "extra": {"param": "people", "free": 10, "each": 100000, "label": "lao động vượt 10 người"}},
+    "LD03": {"name": "Quy chế tài chính", "unit": "lần", "kind": "VV", "price": 3000000, "khuon": "2"},
+    "LD04": {"name": "Đăng ký nội quy lao động", "unit": "lần", "kind": "VV", "price": 3000000, "khuon": "2"},
+    "LD05": {"name": "Đăng ký thỏa ước lao động tập thể", "unit": "lần", "kind": "VV", "price": 3000000, "khuon": "2"},
+    "LD06": {"name": "Gói trọn gói lao động (BHXH lần đầu + HĐLĐ + thang bảng lương + quy chế tài chính)", "unit": "gói", "kind": "VV", "price": 10000000, "khuon": "2", "extra": {"param": "people", "free": 10, "each": 100000, "label": "lao động vượt 10 người"}},
+    "CD01": {"name": "Đăng ký công đoàn cơ sở", "unit": "lần", "kind": "VV", "price": 5000000, "khuon": "2", "extra": {"param": "people", "free": 10, "each": 100000, "label": "lao động vượt 10 người"}},
+    "CD02": {"name": "Quyết toán công đoàn cơ sở", "unit": "lần", "kind": "VV", "price": 2000000, "khuon": "2", "variants": {"nam_hien_tai": 2000000, "nam_cu": 3000000}, "extra": {"param": "people", "free": 10, "each": 100000, "label": "lao động vượt 10 người"}},
+    "CD03": {"name": "Xử lý sự vụ công đoàn", "unit": "năm", "kind": "VV", "price": 1000000, "khuon": "2", "extra": {"param": "people", "free": 10, "each": 100000, "label": "lao động vượt 10 người"}, "manual_extra": [500000, 1000000]},
+    "GTH1": {"name": "Giải thể doanh nghiệp (trọn gói: Sở Tài chính, cơ quan thuế, Hải quan)", "unit": "hồ sơ", "kind": "VV", "price": 12000000, "khuon": "2LK",
+      "scope": ["Soạn và nộp hồ sơ chấm dứt hiệu lực mã số thuế tại cơ quan thuế quản lý", "Soạn và nộp hồ sơ giải thể doanh nghiệp tại Sở Tài chính/Cơ quan đăng ký kinh doanh theo quy định hiện hành", "Soạn và nộp hồ sơ đề nghị xác nhận hoàn thành nghĩa vụ thuế xuất nhập khẩu tại cơ quan Hải quan", "Đại diện doanh nghiệp làm việc với cơ quan thuế trong phạm vi hồ sơ giải thể trên cơ sở số liệu, hồ sơ và chứng từ do khách hàng cung cấp", "Theo dõi tình trạng xử lý hồ sơ và thông báo cho khách hàng các vấn đề phát sinh trong quá trình giải thể", "Nhận kết quả hoàn tất thủ tục giải thể và bàn giao hồ sơ cho khách hàng"],
+      "note": "Không gồm: tiền thuế truy thu, chậm nộp, phạt; rà soát/hoàn thiện sổ sách, BCTC, tờ khai còn thiếu; giải trình số liệu. Giảm 30% khi đi kèm khôi phục MST. Giá tham khảo từng cơ quan chỉ để so sánh, không bán lẻ"},
+    "GT05": {"name": "Giải thể Chi nhánh (hạch toán phụ thuộc, cùng tỉnh)", "unit": "lần", "kind": "VV", "price": 5000000, "khuon": "2"},
+    "GT06": {"name": "Giải thể VPĐD · Kho · Cửa hàng · Địa điểm kinh doanh", "unit": "lần", "kind": "VV", "price": 2000000, "khuon": "2"},
+    "GT-CN-DL": {"name": "Giải thể chi nhánh hạch toán độc lập", "unit": "lần", "kind": "VV", "price": null, "khuon": "2", "note": "Báo giá riêng — khảo sát trước"},
+    "KPM1": {"name": "Khôi phục mã số thuế, khôi phục hoạt động", "unit": "hồ sơ", "kind": "VV", "price": 15000000, "khuon": "2LK", "note": "Luôn báo phí liên kết 3 tầng, Cấp 3. Giải thể kèm khôi phục: giảm 30% phí giải thể"},
+    "QT04": {"name": "Chuẩn bị và giải trình quyết toán năm (khách có hợp đồng)", "unit": "năm", "kind": "VV", "table": "settlement_prep", "khuon": "1"},
+    "GTR1": {"name": "Giải trình hồ sơ đăng ký sử dụng hóa đơn điện tử", "unit": "sự vụ", "kind": "VV", "price": 3000000, "khuon": "1", "note": "Cấp 3"},
+    "KC01": {"name": "KS-1 Kiểm soát Cơ bản (rà soát chọn mẫu hồ sơ kế toán – thuế)", "unit": "tháng", "kind": "TX", "price": 2000000, "price_from": true, "khuon": "3", "note": "Mức 'từ' — chưa có mức chính thức; chưa có mẫu riêng"},
+    "KC02": {"name": "KS-2 Kiểm soát Toàn diện", "unit": "tháng", "kind": "TX", "price": 5000000, "price_from": true, "khuon": "3", "note": "Mức 'từ' — chưa có mức chính thức; chưa có mẫu riêng"},
+    "CV01": {"name": "CV-1 Cố vấn", "unit": "tháng", "kind": "TX", "price": 6000000, "price_from": true, "khuon": "3", "note": "Mức 'từ' — chưa có mức chính thức; chưa có mẫu riêng"},
+    "CV02": {"name": "CV-2 Cố vấn Chiến lược", "unit": "tháng", "kind": "TX", "price": 10000000, "price_from": true, "khuon": "3", "note": "Mức 'từ' — chưa có mức chính thức; chưa có mẫu riêng"},
+    "PP10": {"name": "Phí dịch vụ nhanh (05–07 ngày làm việc)", "unit": "hồ sơ", "kind": "VV", "price": 2000000, "khuon": "-", "note": "Cộng thêm cho thành lập DN, đơn vị phụ thuộc, thay đổi ĐKKD, thay đổi địa chỉ trụ sở"}
+  },
+  "no_price_services": [
+    "Quyết toán thuế TNCN (chưa có giá, chưa có mẫu)",
+    "Báo cáo tài chính làm lẻ (chỉ có trong phí năm; dòng BCTC năm tạm ngừng 2.000.000/hồ sơ chưa được người dùng duyệt)",
+    "MISA eShop, CukCuk, MeInvoice (bán hàng, nhà hàng)",
+    "KS/CV mức chính thức (chỉ có mức 'từ')",
+    "Hộ kinh doanh (bảng giá riêng đang xây)",
+    "Giải thể chi nhánh hạch toán độc lập",
+    "Khách trên 100 lao động (kế toán, BHXH định kỳ)",
+    "Hồ sơ xác định giá giao dịch liên kết",
+    "Đại diện theo ủy quyền"
+  ]
+}

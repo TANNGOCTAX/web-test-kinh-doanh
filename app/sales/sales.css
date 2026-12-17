@@ -1,0 +1,199 @@
+/* Giao diện Khách tiềm năng — bảng màu vàng. Mọi selector nằm dưới .sales-ui. */
+.sales-ui {
+  --kd-canvas: #FFFDF5;
+  --kd-surface: #FFFFFF;
+  --kd-raised: #FFFBEA;
+  --kd-ink: #2B2118;
+  --kd-muted: #6F6354;
+  --kd-line: #E6D9A8;
+  --kd-primary: #B3261E;
+  --kd-primary-h: #8E1D17;
+  --kd-primary-soft: #FBF0C4;
+  --kd-bar: #9E1F18;
+  --kd-gold: #D0A63A;
+  --kd-gold-ink: #8E1D17;
+  --kd-gold-soft: #FBF0C4;
+  --kd-wash: #FFFBEA;
+  --kd-row-h: #FBF0C4;
+  font-family: var(--font-kd-sans), "Segoe UI", Arial, sans-serif;
+  color: var(--kd-ink);
+  background: var(--kd-canvas);
+  min-height: 100vh;
+}
+.sales-ui .num {
+  font-family: var(--font-kd-mono), ui-monospace, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+/* Dải tiêu đề trang — như dải banner xanh viền vàng của file báo giá */
+.sales-ui .s-head {
+  background: var(--kd-bar);
+  color: #fff;
+  border-radius: 14px;
+  border-bottom: 3px solid var(--kd-gold);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.sales-ui .s-head h1 { margin: 0; font-size: 20px; font-weight: 700; color: #fff; }
+.sales-ui .s-head p { margin: 2px 0 0; font-size: 13px; color: #D6E6F5; }
+.sales-ui .s-head .s-btn { background: rgba(255, 255, 255, .12); color: #fff; border-color: rgba(255, 255, 255, .35); }
+.sales-ui .s-head .s-btn:hover { background: rgba(255, 255, 255, .2); }
+.sales-ui .s-head .s-btn-p { background: var(--kd-gold); color: var(--kd-ink); border-color: transparent; }
+.sales-ui .s-head .s-btn-p:hover { background: #D8B03A; }
+
+/* Nút */
+.sales-ui .s-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 500;
+  border: 1px solid var(--kd-line); background: var(--kd-surface); color: var(--kd-ink);
+  white-space: nowrap; transition: background .15s, border-color .15s;
+}
+.sales-ui .s-btn:hover { background: var(--kd-raised); border-color: #E6D9A8; }
+.sales-ui .s-btn:disabled { opacity: .5; cursor: not-allowed; }
+.sales-ui .s-btn-p { background: var(--kd-primary); color: #fff; border-color: transparent; font-weight: 600; }
+.sales-ui .s-btn-p:hover { background: var(--kd-primary-h); }
+.sales-ui .s-btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 8px; }
+.sales-ui .s-btn:focus-visible, .sales-ui .s-back:focus-visible { outline: 2px solid var(--kd-gold); outline-offset: 2px; }
+
+/* Nút quay lại danh sách — nổi bật, ghim trên đầu khi cuộn */
+.sales-ui .s-topbar {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  background: var(--kd-surface); border: 1px solid var(--kd-line);
+  border-top: 3px solid var(--kd-gold); border-radius: 14px;
+  padding: 10px 14px; box-shadow: 0 6px 16px rgba(21, 40, 60, .06);
+}
+.sales-ui .s-back {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 16px 8px 10px; border-radius: 11px;
+  background: var(--kd-primary-soft); color: var(--kd-primary);
+  border: 1.5px solid var(--kd-primary); font-weight: 700; font-size: 14px; white-space: nowrap;
+}
+.sales-ui .s-back:hover { background: #D3E5F5; }
+.sales-ui .s-back .ar {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--kd-primary); color: #fff;
+  display: grid; place-items: center; font-size: 14px; line-height: 1;
+}
+
+/* Ô số liệu — mỗi ô một màu nhạt riêng */
+.sales-ui .s-tile { border-radius: 14px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; background: var(--tb); color: var(--tc); }
+.sales-ui .s-tile .k { font-size: 12px; font-weight: 600; }
+.sales-ui .s-tile .v { font-size: 24px; font-weight: 700; line-height: 1.2; }
+.sales-ui .s-tile .v small { font-size: 12px; font-weight: 500; margin-left: 3px; }
+.sales-ui .s-tile .f { font-size: 12px; color: var(--kd-muted); }
+.sales-ui .tone-red  { --tc: #B42318; --tb: #FDE8E6; }
+.sales-ui .tone-amb  { --tc: #A15C07; --tb: #FDF0DC; }
+.sales-ui .tone-grn  { --tc: #18704A; --tb: #E0F3E9; }
+.sales-ui .tone-blue { --tc: #B3261E; --tb: #FBF0C4; }
+.sales-ui .tone-gold { --tc: #8E1D17; --tb: #FFF2CC; }
+.sales-ui .tone-sky  { --tc: #2F7FB8; --tb: #E4F0FA; }
+
+/* Khối nội dung + tiêu đề khối */
+.sales-ui .s-panel { background: var(--kd-surface); border: 1px solid var(--kd-line); border-radius: 14px; overflow: hidden; }
+.sales-ui .s-panel-h {
+  padding: 10px 16px; font-size: 14px; font-weight: 700;
+  background: var(--kd-primary-soft); color: var(--kd-primary); border-bottom: 1px solid var(--kd-line);
+}
+.sales-ui .s-card-h {
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 16px; font-size: 14px; font-weight: 700;
+  background: var(--kd-bar); color: #fff;
+}
+.sales-ui .s-card-h .st {
+  font-size: 11px; font-weight: 700; letter-spacing: .06em;
+  background: #F7E9B0; color: var(--kd-ink); padding: 2px 8px; border-radius: 6px;
+}
+.sales-ui .s-card-b { padding: 14px 16px; }
+
+/* Bảng — tiêu đề nền xanh, dòng xen kẽ như bảng trong file báo giá */
+.sales-ui .s-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.sales-ui .s-tbl th {
+  background: var(--kd-bar); color: #fff; font-size: 12px; font-weight: 600;
+  padding: 10px 12px; text-align: center; white-space: nowrap;
+}
+.sales-ui .s-tbl td { padding: 10px 12px; border-top: 1px solid var(--kd-line); text-align: center; vertical-align: middle; }
+.sales-ui .s-tbl th.l, .sales-ui .s-tbl td.l { text-align: left; }
+.sales-ui .s-tbl th.r, .sales-ui .s-tbl td.r { text-align: right; }
+.sales-ui .s-tbl tbody tr:nth-child(even) td { background: var(--kd-wash); }
+.sales-ui .s-tbl tbody tr.s-click { cursor: pointer; }
+.sales-ui .s-tbl tbody tr:hover td { background: var(--kd-row-h); }
+/* Kẻ dọc giữa các cột — anh chốt 26/10/2026: dòng liền nhau xen màu, CÓ kẻ dọc. */
+.sales-ui .s-tbl th + th, .sales-ui .s-tbl td + td { border-left: 1px solid var(--kd-line); }
+/* Tiêu đề bảng dính khi cuộn trong khung .s-scroll — anh không chịu được cảnh kéo xuống mất tiêu đề. */
+.sales-ui .s-tbl thead th { position: sticky; top: 0; z-index: 3; }
+/* Dòng tổng cuối bảng */
+.sales-ui .s-tbl tbody tr.s-sum td { background: var(--kd-gold-soft); font-weight: 700; border-top: 2px solid var(--kd-gold); }
+.sales-ui .s-tbl tbody tr.s-sum:hover td { background: var(--kd-gold-soft); }
+
+/* Nhân viên ĐẠT mốc doanh số: nền xanh lá nhạt cho nổi khỏi người chưa đạt */
+.sales-ui .s-tbl tbody tr.s-dat td { background: #ECFDF5; }
+.sales-ui .s-tbl tbody tr.s-dat:hover td { background: #D7F7E8; }
+
+/* Khung cuộn của bảng dài: thanh kéo ngang nằm ngay dưới màn hình, không phải lôi tới cuối bảng */
+.sales-ui .s-scroll { overflow: auto; max-height: calc(100vh - 300px); min-height: 220px; }
+
+/* Hàng lọc trên mỗi tab: cao CỐ ĐỊNH để chuyển tab không lệch dòng (anh bắt lỗi 21/11/2026) */
+.sales-ui .s-filter {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  min-height: 40px; margin-bottom: 12px;
+}
+
+/* Thanh tab: các tab CHIA ĐỀU trong MỘT khung trắng (anh chỉ 01/11/2026) */
+.sales-ui .s-tabs {
+  display: grid; gap: 4px; padding: 4px; margin-bottom: 12px;
+  border-radius: 16px; border: 1px solid var(--kd-line); background: var(--kd-surface);
+}
+.sales-ui .s-tab {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  height: 38px; padding: 0 8px; border-radius: 12px; font-size: 13px; font-weight: 600;
+  color: #4B5563; white-space: nowrap; overflow: hidden; transition: background-color .12s, color .12s;
+}
+.sales-ui .s-tab:hover { background: var(--kd-wash); color: var(--kd-primary); }
+.sales-ui .s-tab.on { background: var(--kd-primary); color: #fff; }
+.sales-ui .s-tab .n {
+  font-size: 12px; font-weight: 700; min-width: 20px; padding: 0 5px; border-radius: 7px;
+  background: rgba(0, 0, 0, .06); color: inherit;
+}
+.sales-ui .s-tab.on .n { background: rgba(255, 255, 255, .22); }
+.sales-ui .s-tab .lb { overflow: hidden; text-overflow: ellipsis; }
+
+/* Nút lọc dạng chip */
+.sales-ui .s-chip {
+  padding: 6px 12px; border-radius: 9px; font-size: 13px;
+  border: 1px solid var(--kd-line); background: var(--kd-surface); color: var(--kd-ink);
+}
+.sales-ui .s-chip:hover { border-color: #E6D9A8; }
+.sales-ui .s-chip.on { background: var(--kd-primary); color: #fff; border-color: var(--kd-primary); font-weight: 600; }
+.sales-ui .s-chip .n { margin-left: 4px; opacity: .65; font-weight: 600; }
+
+/* Ô nhập */
+.sales-ui .s-input {
+  width: 100%; padding: 8px 12px; border-radius: 10px; font-size: 14px;
+  border: 1px solid var(--kd-line); background: var(--kd-surface); color: var(--kd-ink);
+}
+.sales-ui .s-input:focus { outline: none; border-color: var(--kd-primary); box-shadow: 0 0 0 3px var(--kd-primary-soft); }
+.sales-ui .s-input:disabled { background: var(--kd-raised); color: var(--kd-muted); }
+
+/* Khung tổng phí */
+.sales-ui .s-total {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 16px; background: var(--kd-gold-soft); border-top: 2px solid var(--kd-gold);
+}
+.sales-ui .s-total .num { font-size: 22px; font-weight: 600; color: var(--kd-gold-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .sales-ui * { transition: none !important; }
+}
+
+/* Bộ lọc kỳ đặt trên dải tiêu đề xanh */
+.sales-ui .s-head .s-chip { background: rgba(255, 255, 255, .12); color: #fff; border-color: rgba(255, 255, 255, .3); }
+.sales-ui .s-head .s-chip:hover { background: rgba(255, 255, 255, .2); }
+.sales-ui .s-head .s-chip.on { background: var(--kd-gold); color: var(--kd-ink); border-color: transparent; }
+.sales-ui .s-head .s-input { background: #fff; }
+.sales-ui .s-head b { color: #FFE8A3; }
